@@ -1,3 +1,13 @@
+test
+schools
+sports
+hospitals
+fitness
+news
+jobs
+games
+movies
+tv diziler
 extremadura - real betis
 işçi
 amad diallo
@@ -88,13 +98,3 @@ denizbank
 archie brown
 vadeli mevduat
 marmarabirlik
-gümüş
-el salvador
-çağatay ulusoy
-erzurumspor - göztepe
-charles leclerc
-patlama
-jennifer lawrence
-amed rize maçı
-avrupa birliği
-esat yontunç
